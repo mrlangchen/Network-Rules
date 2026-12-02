@@ -32,9 +32,9 @@ def general
     ipv6 = false
     prefer-ipv6 = false
     dns-server = #{primary},#{secondary}
-    direct-dns-server = #{primary},#{secondary}
+    direct-dns-server = https://dns.alidns.com/dns-query
     fallback-dns-server = #{secondary}
-    proxy-dns-server = #{primary},#{secondary}
+    proxy-dns-server = https://dns.alidns.com/dns-query
     dns-direct-system = false
     dns-fallback-system = false
     dns-direct-fallback-proxy = false
