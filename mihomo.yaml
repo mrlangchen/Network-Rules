@@ -17,9 +17,9 @@ proxy-groups:
 - name: "🚀 节点选择"
   type: select
   proxies:
-  - "🔗 ISP 链式代理"
   - "✈️ WgetCloud"
   - "📺 CMYNetwork"
+  - "🔗 ISP 链式代理"
   - "🇸🇬 新加坡节点"
   - "🇹🇼 台湾节点"
   - "🇭🇰 香港节点"
@@ -29,15 +29,12 @@ proxy-groups:
 - name: "🏠 国内服务"
   type: select
   proxies:
-  - "🚀 节点选择"
-  - "🔗 ISP 链式代理"
-  - "✈️ WgetCloud"
   - "🇨🇳 国内直连"
+  - "🚀 节点选择"
 - name: "🐟 漏网之鱼"
   type: select
   proxies:
   - "🚀 节点选择"
-  - "🔗 ISP 链式代理"
   - "✈️ WgetCloud"
   - "🇨🇳 国内直连"
 - name: "📹 视频服务"
@@ -90,230 +87,156 @@ proxy-groups:
 - name: "🍎 Apple Intelligence"
   type: select
   proxies:
-  - "✈️ WgetCloud"
-  - "🔗 ISP 链式代理"
   - "🚀 节点选择"
+  - "🔗 ISP 链式代理"
 - name: "☁️ CloudFlare"
   type: select
   proxies:
-  - "✈️ WgetCloud"
-  - "🔗 ISP 链式代理"
   - "🚀 节点选择"
+  - "🔗 ISP 链式代理"
 - name: "🐙 GitHub"
   type: select
   proxies:
-  - "✈️ WgetCloud"
-  - "🔗 ISP 链式代理"
   - "🚀 节点选择"
+  - "🔗 ISP 链式代理"
 - name: "🏎️ Formula 1"
   type: select
   proxies:
   - "🇺🇸 美国节点"
   - "🚀 节点选择"
-  - "✈️ WgetCloud"
-  - "📺 CMYNetwork"
-  - "🔗 ISP 链式代理"
+  - "📹 视频服务"
 - name: "📺 Apple TV"
   type: select
   proxies:
   - "🇺🇸 美国节点"
   - "🚀 节点选择"
-  - "✈️ WgetCloud"
-  - "📺 CMYNetwork"
-  - "🔗 ISP 链式代理"
+  - "📹 视频服务"
 - name: "🍎 Apple Account"
   type: select
   proxies:
-  - "✈️ WgetCloud"
-  - "🔗 ISP 链式代理"
   - "🚀 节点选择"
-  - "🇸🇬 新加坡节点"
-  - "🇺🇸 美国节点"
+  - "✈️ WgetCloud"
   - "🇨🇳 国内直连"
 - name: "🛍️ App Store"
   type: select
   proxies:
-  - "✈️ WgetCloud"
-  - "🔗 ISP 链式代理"
   - "🚀 节点选择"
-  - "🇸🇬 新加坡节点"
-  - "🇺🇸 美国节点"
+  - "✈️ WgetCloud"
   - "🇨🇳 国内直连"
 - name: "🎵 Apple Music"
   type: select
   proxies:
-  - "✈️ WgetCloud"
-  - "🔗 ISP 链式代理"
   - "🚀 节点选择"
-  - "🇸🇬 新加坡节点"
-  - "🇺🇸 美国节点"
+  - "✈️ WgetCloud"
   - "🇨🇳 国内直连"
 - name: "🎵 iTunes"
   type: select
   proxies:
-  - "✈️ WgetCloud"
-  - "🔗 ISP 链式代理"
   - "🚀 节点选择"
-  - "🇸🇬 新加坡节点"
-  - "🇺🇸 美国节点"
+  - "✈️ WgetCloud"
   - "🇨🇳 国内直连"
 - name: "☁️ iCloud"
   type: select
   proxies:
-  - "✈️ WgetCloud"
-  - "🔗 ISP 链式代理"
   - "🚀 节点选择"
-  - "🇸🇬 新加坡节点"
-  - "🇺🇸 美国节点"
+  - "✈️ WgetCloud"
   - "🇨🇳 国内直连"
 - name: "📨 Apple Push"
   type: select
   proxies:
-  - "✈️ WgetCloud"
-  - "🔗 ISP 链式代理"
   - "🚀 节点选择"
-  - "🇸🇬 新加坡节点"
-  - "🇺🇸 美国节点"
+  - "✈️ WgetCloud"
   - "🇨🇳 国内直连"
 - name: "🍏 Appple"
   type: select
   proxies:
-  - "✈️ WgetCloud"
-  - "🔗 ISP 链式代理"
   - "🚀 节点选择"
-  - "🇸🇬 新加坡节点"
-  - "🇺🇸 美国节点"
+  - "✈️ WgetCloud"
   - "🇨🇳 国内直连"
 - name: "📧 Mail"
   type: select
   proxies:
-  - "✈️ WgetCloud"
-  - "🔗 ISP 链式代理"
   - "🚀 节点选择"
-  - "🇸🇬 新加坡节点"
-  - "🇺🇸 美国节点"
+  - "✈️ WgetCloud"
   - "🇨🇳 国内直连"
 - name: "🔎 Google"
   type: select
   proxies:
-  - "✈️ WgetCloud"
-  - "🔗 ISP 链式代理"
   - "🚀 节点选择"
-  - "🇸🇬 新加坡节点"
-  - "🇺🇸 美国节点"
+  - "✈️ WgetCloud"
   - "🇨🇳 国内直连"
 - name: Ⓜ️ OneDrive
   type: select
   proxies:
-  - "✈️ WgetCloud"
-  - "🔗 ISP 链式代理"
   - "🚀 节点选择"
-  - "🇸🇬 新加坡节点"
-  - "🇺🇸 美国节点"
+  - "✈️ WgetCloud"
   - "🇨🇳 国内直连"
 - name: Ⓜ️ Microsoft
   type: select
   proxies:
-  - "✈️ WgetCloud"
-  - "🔗 ISP 链式代理"
   - "🚀 节点选择"
-  - "🇸🇬 新加坡节点"
-  - "🇺🇸 美国节点"
+  - "✈️ WgetCloud"
   - "🇨🇳 国内直连"
 - name: "🌐 Meta"
   type: select
   proxies:
   - "🚀 节点选择"
-  - "🔗 ISP 链式代理"
-  - "✈️ WgetCloud"
-  - "📺 CMYNetwork"
   - "📹 视频服务"
 - name: "✖️ X"
   type: select
   proxies:
   - "🚀 节点选择"
-  - "🔗 ISP 链式代理"
-  - "✈️ WgetCloud"
-  - "📺 CMYNetwork"
   - "📹 视频服务"
 - name: "📹 TikTok"
   type: select
   proxies:
   - "📹 视频服务"
   - "🚀 节点选择"
-  - "🔗 ISP 链式代理"
-  - "✈️ WgetCloud"
-  - "📺 CMYNetwork"
 - name: "📹 油管视频"
   type: select
   proxies:
   - "📹 视频服务"
   - "🚀 节点选择"
-  - "🔗 ISP 链式代理"
-  - "✈️ WgetCloud"
-  - "📺 CMYNetwork"
 - name: "📲 电报消息"
   type: select
   proxies:
   - "📹 视频服务"
   - "🚀 节点选择"
-  - "🔗 ISP 链式代理"
-  - "✈️ WgetCloud"
-  - "📺 CMYNetwork"
 - name: "🎥 奈飞视频"
   type: select
   proxies:
   - "📹 视频服务"
   - "🚀 节点选择"
-  - "🔗 ISP 链式代理"
-  - "✈️ WgetCloud"
-  - "📺 CMYNetwork"
 - name: "🎥 亚马逊视频"
   type: select
   proxies:
   - "📹 视频服务"
   - "🚀 节点选择"
-  - "🔗 ISP 链式代理"
-  - "✈️ WgetCloud"
-  - "📺 CMYNetwork"
 - name: "🎥 迪士尼+"
   type: select
   proxies:
   - "📹 视频服务"
   - "🚀 节点选择"
-  - "🔗 ISP 链式代理"
-  - "✈️ WgetCloud"
-  - "📺 CMYNetwork"
 - name: "📥 PikPak"
   type: select
   proxies:
   - "📹 视频服务"
   - "🚀 节点选择"
-  - "🔗 ISP 链式代理"
-  - "✈️ WgetCloud"
-  - "📺 CMYNetwork"
 - name: "🎧 Spotify"
   type: select
   proxies:
-  - "📹 视频服务"
   - "🚀 节点选择"
-  - "🔗 ISP 链式代理"
-  - "✈️ WgetCloud"
-  - "📺 CMYNetwork"
+  - "📹 视频服务"
 - name: "🧲 P2P 下载"
   type: select
   proxies:
   - "📹 视频服务"
   - "🚀 节点选择"
-  - "🔗 ISP 链式代理"
-  - "✈️ WgetCloud"
-  - "📺 CMYNetwork"
   - "🇨🇳 国内直连"
 - name: "💳 PayPal"
   type: select
   proxies:
   - "🚀 节点选择"
-  - "🔗 ISP 链式代理"
   - "🇸🇬 新加坡节点"
   - "🇭🇰 香港节点"
   - "🇺🇸 美国节点"
@@ -322,7 +245,6 @@ proxy-groups:
   type: select
   proxies:
   - "🚀 节点选择"
-  - "🔗 ISP 链式代理"
   - "🇸🇬 新加坡节点"
   - "🇭🇰 香港节点"
   - "🇺🇸 美国节点"
@@ -331,7 +253,6 @@ proxy-groups:
   type: select
   proxies:
   - "🚀 节点选择"
-  - "🔗 ISP 链式代理"
   - "🇸🇬 新加坡节点"
   - "🇭🇰 香港节点"
   - "🇺🇸 美国节点"
@@ -341,18 +262,12 @@ proxy-groups:
   proxies:
   - "🇭🇰 香港节点"
   - "🚀 节点选择"
-  - "🔗 ISP 链式代理"
-  - "🇸🇬 新加坡节点"
-  - "🇺🇸 美国节点"
   - "🇨🇳 国内直连"
 - name: "📈 券商"
   type: select
   proxies:
   - "🇭🇰 香港节点"
   - "🚀 节点选择"
-  - "🔗 ISP 链式代理"
-  - "🇸🇬 新加坡节点"
-  - "🇺🇸 美国节点"
   - "🇨🇳 国内直连"
 - name: "🇸🇬 新加坡节点"
   type: url-test
@@ -480,14 +395,6 @@ rule-providers:
     format: text
     url: https://raw.githubusercontent.com/mrlangchen/Network-Rules/main/rules/GitHub.list
     path: "./cache/rules/20261119-final/GitHub.list"
-    interval: 86400
-    proxy: "🔗 ISP 链式代理"
-  AppDNS:
-    type: http
-    behavior: classical
-    format: text
-    url: https://raw.githubusercontent.com/mrlangchen/Network-Rules/main/rules/AppDNS.list
-    path: "./cache/rules/20261119-final/AppDNS.list"
     interval: 86400
     proxy: "🔗 ISP 链式代理"
   Duolingo:
@@ -756,8 +663,6 @@ rules:
 - "RULE-SET,AppleIntelligence,🍎 Apple Intelligence"
 - RULE-SET,Cloudflare,☁️ CloudFlare
 - "RULE-SET,GitHub,🐙 GitHub"
-- "RULE-SET,AppDNS,🔗 ISP 链式代理"
-- "RULE-SET,Duolingo,🇸🇬 新加坡节点"
 - "RULE-SET,Formula1,🏎️ Formula 1"
 - "RULE-SET,AppleTV,📺 Apple TV"
 - "RULE-SET,AppleAccount,🍎 Apple Account"
