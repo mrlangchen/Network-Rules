@@ -48,18 +48,14 @@ proxy-groups:
   - "🇭🇰 香港节点"
   - "🇯🇵 日本节点"
   - "🇺🇸 美国节点"
-- name: "🇨🇳 国内直连"
-  type: select
-  proxies:
-  - DIRECT
-- name: "✈️ WgetCloud"
-  type: select
-  use:
-  - AIRPORT
 - name: "📺 CMYNetwork"
   type: select
   use:
   - CMY_AIRPORT
+- name: "✈️ WgetCloud"
+  type: select
+  use:
+  - AIRPORT
 - name: "🔗 ISP 链式代理"
   type: select
   proxies:
@@ -324,6 +320,10 @@ proxy-groups:
   - AIRPORT
   proxies:
   - REJECT
+- name: "🇨🇳 国内直连"
+  type: select
+  proxies:
+  - DIRECT
 rule-providers:
   LAN:
     type: http
