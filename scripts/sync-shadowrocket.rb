@@ -25,7 +25,7 @@ def general
     # 在 ISP 节点详情的「代理通过」中指定机场入口，并在首页选中 ISP 节点。
     # 首次启动若机场入口的域名解析依赖代理自身，请使用机场提供的入口 IP，并保留原 TLS/SNI 设置。
     [General]
-    update-url = #{RAW}/Shadowrocket.conf
+    update-url = #{RAW}/network_rules.conf
     bypass-system = false
     skip-proxy = localhost,127.0.0.1
     tun-excluded-routes = 127.0.0.0/8
@@ -150,4 +150,4 @@ rules.each_with_index do |rule, index|
 end
 raise 'Missing final rule' unless lines.last.start_with?('FINAL,')
 lines.concat(['', '[Host]', 'localhost = 127.0.0.1'])
-File.write(File.join(ROOT, 'Shadowrocket.conf'), lines.join("\n") + "\n")
+File.write(File.join(ROOT, 'network_rules.conf'), lines.join("\n") + "\n")
