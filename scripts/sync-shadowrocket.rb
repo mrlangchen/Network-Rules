@@ -7,7 +7,7 @@ ROOT = File.expand_path('..', __dir__)
 RAW = 'https://raw.githubusercontent.com/mrlangchen/Network-Rules/main'
 AIRPORTS = {
   'AIRPORT' => 'WgetCloud',
-  'CMY_AIRPORT' => 'CMYNetwork'
+  'BACKUP_AIRPORT' => '备用机场'
 }.freeze
 ISP_GROUP = '🔗 ISP 链式代理'
 ISP_NODE = 'ISP 出口'
