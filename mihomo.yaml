@@ -8,17 +8,17 @@ proxy-providers:
     payload:
     - name: LOCAL_AIRPORT_NOT_CONFIGURED
       type: reject
-  CMY_AIRPORT:
+  BACKUP_AIRPORT:
     type: inline
     payload:
-    - name: LOCAL_CMY_NOT_CONFIGURED
+    - name: LOCAL_BACKUP_AIRPORT_NOT_CONFIGURED
       type: reject
 proxy-groups:
 - name: "🚀 节点选择"
   type: select
   proxies:
   - "✈️ WgetCloud"
-  - "📺 CMYNetwork"
+  - "📺 备用机场"
   - "🔗 ISP 链式代理"
   - "🇸🇬 新加坡节点"
   - "🇹🇼 台湾节点"
@@ -40,7 +40,7 @@ proxy-groups:
 - name: "📹 视频服务"
   type: select
   proxies:
-  - "📺 CMYNetwork"
+  - "📺 备用机场"
   - "✈️ WgetCloud"
   - "🚀 节点选择"
   - "🇸🇬 新加坡节点"
@@ -48,10 +48,10 @@ proxy-groups:
   - "🇭🇰 香港节点"
   - "🇯🇵 日本节点"
   - "🇺🇸 美国节点"
-- name: "📺 CMYNetwork"
+- name: "📺 备用机场"
   type: select
   use:
-  - CMY_AIRPORT
+  - BACKUP_AIRPORT
 - name: "✈️ WgetCloud"
   type: select
   use:
